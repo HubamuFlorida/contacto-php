@@ -10,7 +10,7 @@ try {
         [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
     );
 } catch (PDOException $ex) {
-    die('Error: ' . $ex->getMessage());
+    die('No se pudo conectar a la base de datos. Revisa config.php y que hayas importado schema.sql.');
 }
 
 $aviso = '';
